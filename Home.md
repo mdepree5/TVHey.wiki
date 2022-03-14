@@ -1,7 +1,4 @@
-Welcome to the TVHey wiki!
-<br />
-### Slack clone 
-<br />
+# Welcome to the TVHey wiki!
 
 ## [API Routes](./api-routes)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
