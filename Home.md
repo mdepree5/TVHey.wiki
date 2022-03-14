@@ -12,9 +12,6 @@ Schema of the PostgresQL database
 ## [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
 
-## [Frontend Routes](./frontend-routes)
-Routes that return an HTML page that the user can interact with
-
 ## [User Stories](./user-stories)
 List of user stories for each feature and their respective acceptance criteria
 
