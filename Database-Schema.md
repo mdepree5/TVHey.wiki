@@ -1,7 +1,7 @@
 <a href="https://dbdiagram.io/d/621e5d2954f9ad109a3e6fd4"><strong>Database Schema »</strong></a>
 <br />
-
-<img src="https://capstone-slack-clone.s3.amazonaws.com/schema.png" width="600" height="550">
+https://capstone-slack-clone.s3.amazonaws.com/schema.png
+<img src="" width="600" height="550">
 <br />
 
 # User
