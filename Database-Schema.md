@@ -35,7 +35,7 @@
 |-------------|-------------|------------------------|
 | id          | integer     | not null, pk           |
 | author_id   | integer     | not null, fk(User)     |
-| content     | text        | not null               |
 | channel_id  | integer     | not null, fk(Channel)  |
+| content     | text        | not null               |
 | createdAt   | datetime    | not null               |
 | updatedAt   | datetime    | not null               |
