@@ -13,8 +13,6 @@
 | display_name   | string(100)   | not null         |
 | image_url      | string(255)   |                  |
 | hashedPassword | binary string | not null         |
-| createdAt      | datetime      | not null         |
-| updatedAt      | datetime      |                  |
 
 <br />
 
