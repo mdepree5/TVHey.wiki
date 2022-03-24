@@ -12,5 +12,5 @@ List of features needed for the minimum viable product, MVP
 ## [User Stories](./user-stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## [Wire Frame](./wireframe)
+## [Wire Frame](./Wireframes)
 Wireframes
