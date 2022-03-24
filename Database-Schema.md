@@ -11,10 +11,10 @@
 | email          | string(255)   | not null, unique |
 | username       | string(50)    | not null, unique |
 | display_name   | string(100)   | not null         |
-| image_url      | string(255)   | not null         |
+| image_url      | string(255)   |                  |
 | hashedPassword | binary string | not null         |
 | createdAt      | datetime      | not null         |
-| updatedAt      | datetime      | not null         |
+| updatedAt      | datetime      |                  |
 
 <br />
 
@@ -26,7 +26,7 @@
 | title        | string(100) | not null           |
 | topic        | string(255) | not null           |
 | createdAt    | datetime    | not null           |
-| updatedAt    | datetime    | not null           |
+| updatedAt    | datetime    |                    |
 
 <br />
 
@@ -38,4 +38,4 @@
 | channel_id  | integer     | not null, fk(Channel)  |
 | content     | text        | not null               |
 | createdAt   | datetime    | not null               |
-| updatedAt   | datetime    | not null               |
+| updatedAt   | datetime    |                        |
