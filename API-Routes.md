@@ -3,7 +3,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Unauthenticated Users
 Any unauthenticated user will be directed to the Login/Sign up Page
-    * `GET /api/login`
+* `GET /api/login`
+* `GET /api/signup`
 
 ## Authenticated Users
 All authenticated users have access to the following routes:
@@ -27,3 +28,9 @@ All authenticated users have access to the following routes:
   * `PUT /api/messages/:id`
 * Delete a message that was written by the user
   * `DELETE /api/messages/:id`
+
+### User
+* Update their user image by uploading an image to AWS
+  * `PUT /api/users/:id/image`
+* Update their display name
+  * `PUT /api/users/:id/display_name`
